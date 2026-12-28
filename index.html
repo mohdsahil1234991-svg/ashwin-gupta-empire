@@ -4,287 +4,503 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
-<title>Ashwin Gupta | The Billionaire Interview</title>
+<meta name="theme-color" content="#090909">
+<title>Ashwin Gupta | Exclusive Billionaire Profile</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --gold:#c9a96e;
-  --black:#080808;
-  --white:#f5f1e9;
-  --muted:#a6a29a;
+:root{
+ --gold:#c9a96e;
+ --bg:#090909;
+ --panel:#121212;
+ --white:#f5f1e9;
+ --muted:#aaa49a;
+ --green:#22c98b;
+ --red:#ed6666;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
- background:var(--black);
+ background:var(--bg);
  color:var(--white);
  font-family:'DM Sans',sans-serif;
  line-height:1.7;
 }
-a{color:inherit;text-decoration:none}
-.topbar{
- border-bottom:1px solid #29251e;
- padding:16px 6%;
+a{text-decoration:none;color:inherit}
+header{
+ position:sticky;
+ top:0;
+ z-index:100;
+ background:rgba(9,9,9,.97);
+ border-bottom:1px solid #3b3020;
+ padding:14px 6%;
  display:flex;
- align-items:center;
  justify-content:space-between;
+ align-items:center;
+ gap:12px;
 }
 .logo{
  font-family:'Playfair Display',serif;
  font-size:23px;
- letter-spacing:3px;
  color:var(--gold);
-}
-.topbar span{
- font-size:10px;
  letter-spacing:3px;
- color:#aaa;
 }
-.nav{
- padding:13px 6%;
+.insta{
+ padding:9px 15px;
+ border:1px solid var(--gold);
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:1.5px;
+}
+nav{
  display:flex;
  justify-content:center;
- gap:35px;
- border-bottom:1px solid #242424;
+ gap:28px;
+ padding:13px;
+ border-bottom:1px solid #29251e;
  font-size:10px;
  letter-spacing:2px;
- color:#bbb;
+ color:#aaa;
+ flex-wrap:wrap;
 }
+nav a:hover{color:var(--gold)}
 .hero{
- min-height:650px;
  display:grid;
  grid-template-columns:1fr 1fr;
+ gap:40px;
  align-items:center;
- gap:35px;
- padding:65px 8%;
- background:radial-gradient(circle at 80% 30%,#292218 0%,#080808 48%);
+ padding:75px 8%;
+ background:radial-gradient(ellipse at 80% 40%,#292116,#090909 60%);
 }
 .eyebrow{
  color:var(--gold);
- font-size:11px;
+ font-size:10px;
  letter-spacing:4px;
  text-transform:uppercase;
 }
 h1{
  font-family:'Playfair Display',serif;
- font-size:clamp(48px,6vw,82px);
+ font-size:clamp(45px,6vw,80px);
  line-height:1.08;
  font-weight:500;
- margin:25px 0;
+ margin:24px 0;
 }
 h1 span{color:var(--gold)}
-.hero p{
- max-width:480px;
- color:#b8b4ac;
- font-size:15px;
-}
-.hero-image{
+.hero p,.intro{color:#b9b3a9;font-size:15px}
+.hero img{
  width:100%;
  height:490px;
  object-fit:cover;
- border:1px solid #655236;
+ border:1px solid #62502e;
 }
-.button{
+.btn{
  display:inline-block;
- margin-top:30px;
- padding:13px 25px;
- border:1px solid var(--gold);
- color:var(--gold);
- font-size:11px;
+ background:var(--gold);
+ color:#090909;
+ padding:13px 23px;
+ font-size:10px;
+ font-weight:700;
  letter-spacing:2px;
+ margin-top:25px;
 }
-.section{
- padding:85px 9%;
-}
+.section{padding:75px 8%}
 .section-title{
  font-family:'Playfair Display',serif;
- font-size:42px;
+ font-size:clamp(32px,4vw,45px);
  font-weight:500;
- margin:12px 0 25px;
+ margin:12px 0 20px;
 }
-.intro{
- max-width:780px;
- color:#c3beb5;
- font-size:16px;
+.intro{max-width:780px}
+.divider{
+ height:1px;
+ background:#403321;
+ margin:25px 0;
 }
+
+/* NET WORTH MARKET TERMINAL */
+.market-section{
+ padding:65px 6%;
+ background:#0d0e0e;
+ border-top:1px solid #382e20;
+ border-bottom:1px solid #382e20;
+}
+.market-header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin-bottom:25px;
+}
+.market-title{
+ font-family:'Playfair Display',serif;
+ font-size:30px;
+}
+.sim-badge{
+ border:1px solid #665331;
+ color:var(--gold);
+ font-size:9px;
+ padding:6px 10px;
+ letter-spacing:1px;
+}
+.market-box{
+ background:#111513;
+ border:1px solid #29372e;
+ padding:25px;
+}
+.market-label{
+ color:#aaa;
+ font-size:10px;
+ letter-spacing:2px;
+}
+.networth{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(35px,7vw,66px);
+ font-variant-numeric:tabular-nums;
+ margin:8px 0;
+ letter-spacing:-1px;
+}
+.market-change{
+ font-size:15px;
+ font-weight:700;
+}
+.green{color:var(--green)}
+.red{color:var(--red)}
+.market-meta{
+ display:flex;
+ justify-content:space-between;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-top:20px;
+ color:#888;
+ font-size:10px;
+}
+.chart-wrap{
+ height:210px;
+ margin-top:20px;
+ position:relative;
+}
+canvas{
+ width:100%;
+ height:100%;
+ display:block;
+}
+.market-history{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;
+ margin-top:20px;
+}
+.market-history div{
+ padding:14px;
+ background:#191b19;
+ border:1px solid #30352e;
+}
+.market-history small{
+ display:block;
+ color:#888;
+ font-size:9px;
+ letter-spacing:1px;
+}
+.market-history strong{
+ display:block;
+ font-size:18px;
+ margin-top:5px;
+ color:var(--gold);
+}
+.market-disclaimer{
+ color:#777;
+ font-size:10px;
+ margin-top:20px;
+}
+
+/* PROFILE */
 .stats{
  display:grid;
  grid-template-columns:repeat(3,1fr);
- border-top:1px solid #403629;
- border-bottom:1px solid #403629;
- margin-top:45px;
+ border:1px solid #443722;
+ margin-top:35px;
 }
 .stat{
- padding:35px 20px;
+ padding:25px 10px;
  text-align:center;
- border-right:1px solid #403629;
+ border-right:1px solid #443722;
 }
 .stat:last-child{border:0}
 .stat strong{
  display:block;
  font-family:'Playfair Display',serif;
- font-size:35px;
+ font-size:30px;
  color:var(--gold);
 }
 .stat small{
- font-size:10px;
- letter-spacing:2px;
- color:#aaa;
- text-transform:uppercase;
+ font-size:9px;
+ color:#999;
+ letter-spacing:1px;
 }
-.counter-section{
- background:#11100e;
- text-align:center;
- padding:75px 20px;
+
+/* PHOTOS */
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:22px;
+ margin-top:35px;
 }
-.counter{
+.photo-card{
+ background:#121212;
+ border:1px solid #393023;
+ overflow:hidden;
+}
+.photo-card img{
+ width:100%;
+ height:420px;
+ object-fit:cover;
+ display:block;
+ transition:transform .5s;
+}
+.photo-card:hover img{transform:scale(1.025)}
+.photo-content{padding:20px}
+.photo-title{
  font-family:'Playfair Display',serif;
- font-size:clamp(42px,8vw,80px);
- color:var(--gold);
- font-variant-numeric:tabular-nums;
- margin:15px 0;
+ font-size:24px;
+ color:#f0e8da;
 }
-.live{
- color:#c8a76b;
- font-size:10px;
- letter-spacing:3px;
+.photo-desc{
+ color:#999;
+ font-size:11px;
+ margin:5px 0 18px;
 }
-.dot{
- display:inline-block;
- width:7px;height:7px;
- background:#c8a76b;
- border-radius:50%;
- margin-right:8px;
- box-shadow:0 0 10px #c8a76b;
+.photo-market{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:10px;
+ padding:13px 0;
+ border-top:1px solid #443722;
+ border-bottom:1px solid #443722;
 }
-.note{
- color:#777;
- font-size:10px;
+.photo-market small{
+ display:block;
+ color:#888;
+ font-size:9px;
+ letter-spacing:1px;
+}
+.photo-market strong{font-size:17px;color:var(--gold)}
+.photo-change{font-size:12px;font-weight:700}
+.photo-quote{
+ font-family:'Playfair Display',serif;
+ color:#e6ddcf;
+ font-size:16px;
  margin-top:15px;
 }
+.photo-tag{
+ color:var(--gold);
+ font-size:9px;
+ letter-spacing:2px;
+ margin-top:13px;
+}
+.photo-card:last-child{grid-column:1/-1}
+.photo-card:last-child img{height:500px}
+
+/* INTERVIEW */
 .interview{
  max-width:850px;
  margin:auto;
 }
+.qa{margin:38px 0}
 .question{
- margin:48px 0 12px;
  font-family:'Playfair Display',serif;
- font-size:27px;
  color:var(--gold);
- line-height:1.4;
+ font-size:25px;
+ margin-bottom:12px;
 }
-.answer{
- color:#c5c0b8;
- font-size:15px;
-}
+.answer{color:#bbb5ac;font-size:14px}
 .quote{
+ background:#15130f;
  border-left:2px solid var(--gold);
- padding:25px 30px;
- margin:55px 0;
- background:#12110f;
+ padding:28px;
+ margin:40px 0;
  font-family:'Playfair Display',serif;
  font-size:25px;
  color:#eee5d5;
 }
-.gallery{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:18px;
- margin-top:35px;
+
+/* LOCATION */
+.location{
+ background:#11110f;
 }
-.gallery img{
- width:100%;
- height:390px;
- object-fit:cover;
- border:1px solid #393329;
+.location-card{
+ border:1px solid #57452b;
+ padding:25px;
+ margin-top:25px;
 }
-.gallery img:last-child{
- grid-column:1/-1;
- height:480px;
-}
-.caption{
- font-size:10px;
+.location-card h3{
+ font-family:'Playfair Display',serif;
  color:var(--gold);
- letter-spacing:2px;
- margin-top:9px;
+ font-size:30px;
 }
-.image-card{margin-bottom:10px}
+.location-card p{
+ color:#aaa;
+ font-size:13px;
+ margin:8px 0;
+}
+.map{
+ width:100%;
+ height:400px;
+ margin-top:20px;
+ border:1px solid #55442c;
+}
+.map iframe{
+ width:100%;
+ height:100%;
+ border:0;
+}
+
+/* END */
 .closing{
  text-align:center;
- padding:90px 20px;
- background:linear-gradient(140deg,#211b12,#090909);
+ padding:85px 20px;
+ background:linear-gradient(140deg,#241c11,#090909);
 }
 .closing h2{
  font-family:'Playfair Display',serif;
- font-size:48px;
+ font-size:clamp(35px,5vw,55px);
  font-weight:500;
- margin:15px;
+ margin:15px 0;
 }
 .footer{
- border-top:1px solid #29251e;
- padding:30px 6%;
  text-align:center;
- font-size:10px;
+ padding:30px 7%;
+ border-top:1px solid #302719;
  color:#777;
- letter-spacing:1px;
+ font-size:10px;
+ line-height:2;
 }
-@media(max-width:750px){
- .hero{grid-template-columns:1fr;padding:50px 7%}
- .hero-image{height:420px}
- .nav{gap:15px;flex-wrap:wrap;font-size:9px}
- .section{padding:60px 7%}
- .stats{grid-template-columns:1fr}
- .stat{border-right:0;border-bottom:1px solid #403629}
+
+@media(max-width:700px){
+ header{padding:12px 4%}
+ .logo{font-size:19px;letter-spacing:2px}
+ .insta{font-size:9px;padding:8px}
+ nav{gap:14px;font-size:8px}
+ .hero{grid-template-columns:1fr;padding:45px 6%}
+ .hero img{height:420px}
+ .section{padding:55px 6%}
+ .market-section{padding:50px 5%}
+ .market-box{padding:17px}
  .gallery{grid-template-columns:1fr}
- .gallery img,.gallery img:last-child{grid-column:auto;height:390px}
- .section-title{font-size:35px}
+ .photo-card:last-child{grid-column:auto}
+ .photo-card img,.photo-card:last-child img{height:400px}
+ .stats{grid-template-columns:1fr}
+ .stat{border-right:0;border-bottom:1px solid #443722}
+ .market-history{grid-template-columns:1fr}
+ .map{height:340px}
 }
 </style>
 </head>
 
 <body>
 
-<header class="topbar">
- <div class="logo">AG.</div>
- <span>EXCLUSIVE EDITION · 2026</span>
+<header>
+ <div class="logo">ASHWIN GUPTA</div>
+ <a class="insta"
+ href="https://www.instagram.com/ashwin_guptapvt/"
+ target="_blank" rel="noopener noreferrer">
+ INSTAGRAM ↗
+ </a>
 </header>
 
-<nav class="nav">
+<nav>
  <a href="#profile">PROFILE</a>
+ <a href="#networth">NET WORTH</a>
+ <a href="#gallery">GALLERY</a>
  <a href="#interview">INTERVIEW</a>
- <a href="#network">NETWORK</a>
- <a href="#gallery">LIFESTYLE</a>
+ <a href="#location">CALIFORNIA</a>
 </nav>
 
+<!-- HERO -->
 <section class="hero" id="profile">
  <div>
-  <div class="eyebrow">THE PRIVATE WEALTH SERIES</div>
-  <h1>Inside The World Of <span>Ashwin Gupta</span></h1>
+  <div class="eyebrow">THE EXCLUSIVE EDITION · 2026</div>
+  <h1>The World Of <span>Ashwin Gupta</span></h1>
   <p>
-   An editorial concept exploring ambition, business philosophy,
-   global connections and the mindset behind an extraordinary
-   billionaire lifestyle.
+   An editorial profile exploring ambition, luxury,
+   entrepreneurship, global connections and the mindset
+   behind building a lasting business legacy.
   </p>
-  <a class="button" href="#interview">READ THE INTERVIEW →</a>
+  <a href="#interview" class="btn">EXPLORE THE INTERVIEW →</a>
  </div>
- <div>
-  <img class="hero-image"
-   src="https://i.ibb.co/JjfSGJR7/669735864-18572384791009110-567444555541215523-n.jpg"
-   alt="Ashwin Gupta at a luxury automotive event">
+
+ <img
+ src="https://i.ibb.co/JjfSGJR7/669735864-18572384791009110-567444555541215523-n.jpg"
+ alt="Luxury automotive event">
+</section>
+
+<!-- LIVE STYLE MARKET -->
+<section class="market-section" id="networth">
+
+ <div class="market-header">
+  <div>
+   <div class="eyebrow">WEALTH MONITOR</div>
+   <h2 class="market-title">Network Valuation</h2>
+  </div>
+  <div class="sim-badge">MARKET-STYLE SIMULATION</div>
+ </div>
+
+ <div class="market-box">
+
+  <div class="market-label">ILLUSTRATIVE NETWORK VALUE · USD</div>
+
+  <div class="networth" id="networthValue">$1,500,000,000</div>
+
+  <div class="market-change green" id="networthChange">
+   ▲ +0.00% (+$0.00)
+  </div>
+
+  <div class="market-meta">
+   <span>SYMBOL: AG-NW</span>
+   <span id="marketStatus">● MARKET SIMULATION ACTIVE</span>
+   <span id="lastUpdate">UPDATING...</span>
+  </div>
+
+  <div class="chart-wrap">
+   <canvas id="marketChart"></canvas>
+  </div>
+
+  <div class="market-history">
+   <div>
+    <small>OPENING VALUE</small>
+    <strong>$1.50B</strong>
+   </div>
+   <div>
+    <small>SESSION HIGH</small>
+    <strong id="sessionHigh">$1.50B</strong>
+   </div>
+   <div>
+    <small>SESSION LOW</small>
+    <strong id="sessionLow">$1.50B</strong>
+   </div>
+  </div>
+
+  <p class="market-disclaimer">
+   This is an animated illustrative valuation simulation.
+   It is not verified personal net worth, an actual stock,
+   a live financial market feed or audited financial information.
+  </p>
  </div>
 </section>
 
+<!-- INTRO -->
 <section class="section">
  <div class="eyebrow">THE COVER STORY</div>
  <h2 class="section-title">Beyond Wealth. Beyond Limits.</h2>
+
  <p class="intro">
-  In this fictional editorial feature, Ashwin Gupta discusses
-  the principles of leadership, long-term thinking, relationships
-  and the importance of building something that lasts beyond
-  personal success.
+  A luxury editorial concept featuring Ashwin Gupta,
+  with a focus on leadership, business thinking,
+  lifestyle and long-term vision.
  </p>
 
  <div class="stats">
@@ -293,167 +509,438 @@ h1 span{color:var(--gold)}
    <small>Illustrative Network Figure</small>
   </div>
   <div class="stat">
-   <strong>Global</strong>
+   <strong>GLOBAL</strong>
    <small>Business Perspective</small>
   </div>
   <div class="stat">
-   <strong>Legacy</strong>
+   <strong>LEGACY</strong>
    <small>Long-Term Vision</small>
   </div>
  </div>
 </section>
 
-<section class="counter-section" id="network">
- <div class="live"><span class="dot"></span>LIVE ANIMATED DISPLAY</div>
- <div class="counter" id="counter">$0</div>
- <div class="eyebrow">NETWORK VALUE · USD</div>
- <p class="note">
-  Illustrative animation based on the $1.5 billion figure supplied
-  for this editorial concept. Not verified financial data.
- </p>
-</section>
-
-<section class="section" id="interview">
- <div class="interview">
-  <div class="eyebrow">THE EXCLUSIVE CONVERSATION</div>
-  <h2 class="section-title">The Interview</h2>
-
-  <p class="intro">
-   A fictionalized magazine-style Q&A created as an editorial
-   presentation, not a transcript of a real interview.
-  </p>
-
-  <div class="question">
-   Q. What does success mean to you beyond money?
-  </div>
-  <p class="answer">
-   Ashwin: Money can create opportunities, but it cannot define
-   a person's character. For me, success is about freedom,
-   meaningful relationships, creating value and having the
-   discipline to keep improving.
-  </p>
-
-  <div class="question">
-   Q. How important is your global network?
-  </div>
-  <p class="answer">
-   Ashwin: Relationships matter enormously. The right conversations
-   can introduce you to perspectives you would never discover
-   on your own. I believe in building connections through trust,
-   consistency and mutual respect.
-  </p>
-
-  <div class="quote">
-   "Think beyond the next opportunity. Build something that
-   can stand the test of time."
-  </div>
-
-  <div class="question">
-   Q. What is your approach to investments?
-  </div>
-  <p class="answer">
-   Ashwin: I believe in understanding the fundamentals, thinking
-   long term and never confusing excitement with opportunity.
-   Patience and informed decisions are important in every
-   business environment.
-  </p>
-
-  <div class="question">
-   Q. What advice would you give young entrepreneurs?
-  </div>
-  <p class="answer">
-   Ashwin: Start with a clear purpose. Learn how businesses work,
-   understand people, protect your reputation and stay consistent.
-   There is no substitute for execution.
-  </p>
-
-  <div class="question">
-   Q. What does the future look like?
-  </div>
-  <p class="answer">
-   Ashwin: The future belongs to people who can adapt. Technology
-   is changing industries, but integrity, creativity and the
-   ability to make good decisions will always matter.
-  </p>
- </div>
-</section>
-
+<!-- FIVE PHOTOS -->
 <section class="section" id="gallery">
- <div class="eyebrow">PERSONAL MOMENTS</div>
- <h2 class="section-title">The Lifestyle Edit</h2>
+ <div class="eyebrow">THE PRIVATE COLLECTION</div>
+ <h2 class="section-title">Lifestyle & Personal Moments</h2>
+
  <p class="intro">
-  A visual collection of luxury automotive events, personal
-  appearances and lifestyle moments.
+  A photographic editorial collection of automotive
+  events, luxury experiences and social appearances.
  </p>
 
  <div class="gallery">
-  <div class="image-card">
-   <img src="https://i.ibb.co/JjfSGJR7/669735864-18572384791009110-567444555541215523-n.jpg" alt="Automotive event">
-   <div class="caption">01 — AUTOMOTIVE CULTURE</div>
-  </div>
 
-  <div class="image-card">
-   <img src="https://i.ibb.co/TBk5Gq65/624852290-18380170873154876-8159940180294030578-n.jpg" alt="Rolls Royce Phantom">
-   <div class="caption">02 — PHANTOM EXPERIENCE</div>
-  </div>
+  <article class="photo-card">
+   <img
+   src="https://i.ibb.co/JjfSGJR7/669735864-18572384791009110-567444555541215523-n.jpg"
+   alt="Automotive event">
 
-  <div class="image-card">
-   <img src="https://i.ibb.co/DgRKwvZT/Dc-ZE-H-GOye-5.jpg" alt="Bugatti event">
-   <div class="caption">03 — BUGATTI COLLECTION</div>
-  </div>
+   <div class="photo-content">
+    <h3 class="photo-title">The Art Of Performance</h3>
+    <p class="photo-desc">Luxury automotive gathering</p>
 
-  <div class="image-card">
-   <img src="https://i.ibb.co/HLKcWWKW/654013498-18076431359127212-8684749391906231010-n.jpg" alt="Luxury social event">
-   <div class="caption">04 — GLOBAL SOCIAL EVENTS</div>
-  </div>
+    <div class="photo-market">
+     <div>
+      <small>ILLUSTRATIVE VALUE</small>
+      <strong>$1.50B</strong>
+     </div>
+     <div class="photo-change green">▲ +0.42%</div>
+    </div>
 
-  <div class="image-card">
-   <img src="https://i.ibb.co/VcnFp113/623208374-18358837099207502-5399704948843933809-n.jpg" alt="Luxury car collection">
-   <div class="caption">05 — PRIVATE AUTOMOTIVE LIFESTYLE</div>
-  </div>
+    <div class="photo-tag">EDITORIAL INSIGHT 01</div>
+    <p class="photo-quote">
+     "Ambition should always move faster than comfort."
+    </p>
+   </div>
+  </article>
+
+  <article class="photo-card">
+   <img
+   src="https://i.ibb.co/TBk5Gq65/624852290-18380170873154876-8159940180294030578-n.jpg"
+   alt="Rolls Royce Phantom">
+
+   <div class="photo-content">
+    <h3 class="photo-title">The Phantom Experience</h3>
+    <p class="photo-desc">Luxury automotive showcase</p>
+
+    <div class="photo-market">
+     <div>
+      <small>ILLUSTRATIVE VALUE</small>
+      <strong>$1.50B</strong>
+     </div>
+     <div class="photo-change red">▼ -0.18%</div>
+    </div>
+
+    <div class="photo-tag">EDITORIAL INSIGHT 02</div>
+    <p class="photo-quote">
+     "Luxury is an experience. Excellence is a habit."
+    </p>
+   </div>
+  </article>
+
+  <article class="photo-card">
+   <img
+   src="https://i.ibb.co/DgRKwvZT/Dc-ZE-H-GOye-5.jpg"
+   alt="Bugatti automotive event">
+
+   <div class="photo-content">
+    <h3 class="photo-title">A World Of Supercars</h3>
+    <p class="photo-desc">Bugatti automotive gathering</p>
+
+    <div class="photo-market">
+     <div>
+      <small>ILLUSTRATIVE VALUE</small>
+      <strong>$1.50B</strong>
+     </div>
+     <div class="photo-change green">▲ +0.65%</div>
+    </div>
+
+    <div class="photo-tag">EDITORIAL INSIGHT 03</div>
+    <p class="photo-quote">
+     "The best opportunities begin with curiosity."
+    </p>
+   </div>
+  </article>
+
+  <article class="photo-card">
+   <img
+   src="https://i.ibb.co/HLKcWWKW/654013498-18076431359127212-8684749391906231010-n.jpg"
+   alt="Luxury social gathering">
+
+   <div class="photo-content">
+    <h3 class="photo-title">The Power Of Connections</h3>
+    <p class="photo-desc">Social event and personal appearance</p>
+
+    <div class="photo-market">
+     <div>
+      <small>ILLUSTRATIVE VALUE</small>
+      <strong>$1.50B</strong>
+     </div>
+     <div class="photo-change red">▼ -0.12%</div>
+    </div>
+
+    <div class="photo-tag">EDITORIAL INSIGHT 04</div>
+    <p class="photo-quote">
+     "Relationships are built on trust, not appearances."
+    </p>
+   </div>
+  </article>
+
+  <article class="photo-card">
+   <img
+   src="https://i.ibb.co/VcnFp113/623208374-18358837099207502-5399704948843933809-n.jpg"
+   alt="Luxury automobile collection">
+
+   <div class="photo-content">
+    <h3 class="photo-title">A Private Collection</h3>
+    <p class="photo-desc">Luxury automotive lifestyle</p>
+
+    <div class="photo-market">
+     <div>
+      <small>ILLUSTRATIVE VALUE</small>
+      <strong>$1.50B</strong>
+     </div>
+     <div class="photo-change green">▲ +0.31%</div>
+    </div>
+
+    <div class="photo-tag">EDITORIAL INSIGHT 05</div>
+    <p class="photo-quote">
+     "A legacy is created through decisions made every day."
+    </p>
+   </div>
+  </article>
+
  </div>
 </section>
 
+<!-- INTERVIEW -->
+<section class="section" id="interview">
+ <div class="interview">
+
+  <div class="eyebrow">THE EXCLUSIVE CONVERSATION</div>
+  <h2 class="section-title">The Billionaire Mindset</h2>
+
+  <p class="intro">
+   A fictionalized editorial Q&A, written in the style
+   of a luxury business magazine. Not a recorded interview.
+  </p>
+
+  <div class="qa">
+   <h3 class="question">
+    Q. What does success mean beyond money?
+   </h3>
+   <p class="answer">
+    Ashwin: Wealth can create opportunities, but it cannot
+    define character. Success means freedom, meaningful
+    relationships, creating value and having the discipline
+    to keep improving.
+   </p>
+  </div>
+
+  <div class="qa">
+   <h3 class="question">
+    Q. How important is a global network?
+   </h3>
+   <p class="answer">
+    Ashwin: Every meaningful connection brings a different
+    perspective. I believe relationships should be built
+    on trust, mutual respect and consistency.
+   </p>
+  </div>
+
+  <div class="quote">
+   "Think beyond the next opportunity.
+   Build something that stands the test of time."
+  </div>
+
+  <div class="qa">
+   <h3 class="question">
+    Q. What is your approach to investments?
+   </h3>
+   <p class="answer">
+    Ashwin: Understand the fundamentals, think long term
+    and never confuse excitement with opportunity.
+    Patience and informed decisions matter.
+   </p>
+  </div>
+
+  <div class="qa">
+   <h3 class="question">
+    Q. What advice would you give young entrepreneurs?
+   </h3>
+   <p class="answer">
+    Ashwin: Start with purpose. Understand people,
+    learn how businesses work, protect your reputation
+    and remain consistent. Execution makes the difference.
+   </p>
+  </div>
+
+  <div class="qa">
+   <h3 class="question">
+    Q. What does the future look like?
+   </h3>
+   <p class="answer">
+    Ashwin: The future belongs to those who adapt.
+    Technology changes industries, but integrity,
+    creativity and sound decisions remain important.
+   </p>
+  </div>
+
+ </div>
+</section>
+<!-- CALIFORNIA LOCATION -->
+<section class="section location" id="location">
+
+ <div class="eyebrow">UNITED STATES · CALIFORNIA</div>
+ <h2 class="section-title">California Luxury Location</h2>
+
+ <p class="intro">
+  Atherton, San Mateo County, California.
+  A prominent luxury residential enclave in Silicon Valley.
+ </p>
+
+ <div class="location-card">
+  <h3>Atherton, California</h3>
+  <p>ZIP CODE: 94027</p>
+  <p>San Mateo County · Silicon Valley · United States</p>
+  <p>Featured luxury location — not a verified business headquarters.</p>
+
+  <div class="map">
+   <iframe
+    src="https://maps.google.com/maps?q=Atherton%2C%20California%2094027&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    loading="lazy"
+    title="Atherton California map"
+    allowfullscreen>
+   </iframe>
+  </div>
+
+  <a class="btn"
+   href="https://www.google.com/maps/search/?api=1&query=Atherton%2C+California+94027"
+   target="_blank" rel="noopener noreferrer">
+   EXPLORE ON GOOGLE MAPS ↗
+  </a>
+ </div>
+</section>
+
+<!-- FOOTER -->
 <section class="closing">
  <div class="eyebrow">THE ASHWIN GUPTA EDITION</div>
- <h2>Success Is A Journey.<br>Legacy Is The Destination.</h2>
+
+ <h2>
+  Success Is A Journey.<br>
+  Legacy Is The Destination.
+ </h2>
+
  <p style="color:#aaa;font-size:12px;letter-spacing:2px">
-  A LUXURY EDITORIAL CONCEPT
+  THE ART OF THINKING BEYOND LIMITS
  </p>
-  <a href="https://www.instagram.com/ashwin_guptapvt/"
-target="_blank"
-rel="noopener noreferrer"
-class="button">
-FOLLOW ON INSTAGRAM ↗
-  </a>
+
+ <a class="btn"
+ href="https://www.instagram.com/ashwin_guptapvt/"
+ target="_blank" rel="noopener noreferrer">
+ FOLLOW ON INSTAGRAM ↗
+ </a>
 </section>
 
 <footer class="footer">
- © 2026 AG. · INDEPENDENT EDITORIAL CONCEPT
- <br><br>
- This is a fictionalized presentation. Interview responses,
- financial figures and animated counters are illustrative
- and are not independently verified or presented as a
- published interview.
+ © 2026 · ASHWIN GUPTA EDITORIAL CONCEPT
+ <br>
+ Net-worth counter and percentage movements are simulated,
+ not actual financial data or verified personal wealth.
+ <br>
+ Interview responses are fictionalized editorial copy.
 </footer>
 
 <script>
-const target = 1500000000;
-const duration = 4000;
-const start = performance.now();
-const counter = document.getElementById("counter");
+/* MARKET-STYLE SIMULATED NET WORTH COUNTER */
 
-function animate(now) {
- const progress = Math.min((now-start)/duration,1);
- const eased = 1-Math.pow(1-progress,4);
- const value = Math.floor(target*eased);
- counter.textContent = "$" + value.toLocaleString("en-US");
+const BASE = 1500000000;
 
- if(progress < 1) {
-  requestAnimationFrame(animate);
- }
+let value = BASE;
+let high = BASE;
+let low = BASE;
+
+let history = Array(60).fill(BASE);
+
+const valueElement = document.getElementById("networthValue");
+const changeElement = document.getElementById("networthChange");
+const highElement = document.getElementById("sessionHigh");
+const lowElement = document.getElementById("sessionLow");
+const timeElement = document.getElementById("lastUpdate");
+
+const canvas = document.getElementById("marketChart");
+const ctx = canvas.getContext("2d");
+
+function money(n){
+ return "$" + Math.round(n).toLocaleString("en-US");
 }
-requestAnimationFrame(animate);
+
+function shortMoney(n){
+ return "$" + (n/1000000000).toFixed(3) + "B";
+}
+
+function resizeCanvas(){
+ const rect = canvas.getBoundingClientRect();
+ const dpr = window.devicePixelRatio || 1;
+
+ canvas.width = rect.width * dpr;
+ canvas.height = rect.height * dpr;
+
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawChart();
+}
+
+function drawChart(){
+ const w = canvas.clientWidth;
+ const h = canvas.clientHeight;
+
+ if(!w || !h) return;
+
+ ctx.clearRect(0,0,w,h);
+
+ const min = Math.min(...history) - 100000;
+ const max = Math.max(...history) + 100000;
+ const range = max-min || 1;
+
+ const points = history.map((v,i)=>({
+  x:(i/(history.length-1))*w,
+  y:h-((v-min)/range)*(h-25)-12
+ }));
+
+ ctx.strokeStyle = "#29332d";
+ ctx.lineWidth = 1;
+
+ for(let i=1;i<4;i++){
+  const y=(h/4)*i;
+  ctx.beginPath();
+  ctx.moveTo(0,y);
+  ctx.lineTo(w,y);
+  ctx.stroke();
+ }
+
+ const positive = value >= BASE;
+ const lineColor = positive ? "#22c98b" : "#ed6666";
+
+ ctx.beginPath();
+ points.forEach((p,i)=>{
+  if(i===0) ctx.moveTo(p.x,p.y);
+  else ctx.lineTo(p.x,p.y);
+ });
+
+ ctx.strokeStyle=lineColor;
+ ctx.lineWidth=2.2;
+ ctx.stroke();
+
+ const gradient=ctx.createLinearGradient(0,0,0,h);
+ gradient.addColorStop(0,positive?
+  "rgba(34,201,139,.22)":"rgba(237,102,102,.20)");
+ gradient.addColorStop(1,"rgba(0,0,0,0)");
+
+ ctx.lineTo(w,h);
+ ctx.lineTo(0,h);
+ ctx.closePath();
+ ctx.fillStyle=gradient;
+ ctx.fill();
+
+ const last=points[points.length-1];
+
+ ctx.beginPath();
+ ctx.arc(last.x,last.y,4,0,Math.PI*2);
+ ctx.fillStyle=lineColor;
+ ctx.fill();
+
+ ctx.font="10px DM Sans";
+ ctx.fillStyle="#777";
+ ctx.fillText(shortMoney(max),5,12);
+ ctx.fillText(shortMoney(min),5,h-4);
+}
+
+function updateMarket(){
+
+ // Simulated random movement.
+ // Not connected to any financial market API.
+ const randomMove=(Math.random()-0.49)*0.000035;
+
+ value=value*(1+randomMove);
+
+ value=Math.max(BASE*0.985,Math.min(BASE*1.015,value));
+
+ high=Math.max(high,value);
+ low=Math.min(low,value);
+
+ history.push(value);
+ if(history.length>60) history.shift();
+
+ const difference=value-BASE;
+ const percentage=(difference/BASE)*100;
+ const positive=difference>=0;
+
+ valueElement.textContent=money(value);
+
+ changeElement.textContent=
+ (positive?"▲ +":"▼ ")+
+ percentage.toFixed(4)+"% ("+
+ (positive?"+":"-")+money(Math.abs(difference))+")";
+
+ changeElement.className=
+ "market-change "+(positive?"green":"red");
+
+ highElement.textContent=shortMoney(high);
+ lowElement.textContent=shortMoney(low);
+
+ timeElement.textContent=
+ "UPDATED "+new Date().toLocaleTimeString("en-US");
+
+ drawChart();
+}
+
+window.addEventListener("resize",resizeCanvas);
+
+resizeCanvas();
+updateMarket();
+
+setInterval(updateMarket,1000);
 </script>
 
 </body>
