@@ -1,0 +1,454 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Ashwin Gupta | The Billionaire Interview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold:#c9a96e;
+  --black:#080808;
+  --white:#f5f1e9;
+  --muted:#a6a29a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:var(--black);
+ color:var(--white);
+ font-family:'DM Sans',sans-serif;
+ line-height:1.7;
+}
+a{color:inherit;text-decoration:none}
+.topbar{
+ border-bottom:1px solid #29251e;
+ padding:16px 6%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+}
+.logo{
+ font-family:'Playfair Display',serif;
+ font-size:23px;
+ letter-spacing:3px;
+ color:var(--gold);
+}
+.topbar span{
+ font-size:10px;
+ letter-spacing:3px;
+ color:#aaa;
+}
+.nav{
+ padding:13px 6%;
+ display:flex;
+ justify-content:center;
+ gap:35px;
+ border-bottom:1px solid #242424;
+ font-size:10px;
+ letter-spacing:2px;
+ color:#bbb;
+}
+.hero{
+ min-height:650px;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ align-items:center;
+ gap:35px;
+ padding:65px 8%;
+ background:radial-gradient(circle at 80% 30%,#292218 0%,#080808 48%);
+}
+.eyebrow{
+ color:var(--gold);
+ font-size:11px;
+ letter-spacing:4px;
+ text-transform:uppercase;
+}
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(48px,6vw,82px);
+ line-height:1.08;
+ font-weight:500;
+ margin:25px 0;
+}
+h1 span{color:var(--gold)}
+.hero p{
+ max-width:480px;
+ color:#b8b4ac;
+ font-size:15px;
+}
+.hero-image{
+ width:100%;
+ height:490px;
+ object-fit:cover;
+ border:1px solid #655236;
+}
+.button{
+ display:inline-block;
+ margin-top:30px;
+ padding:13px 25px;
+ border:1px solid var(--gold);
+ color:var(--gold);
+ font-size:11px;
+ letter-spacing:2px;
+}
+.section{
+ padding:85px 9%;
+}
+.section-title{
+ font-family:'Playfair Display',serif;
+ font-size:42px;
+ font-weight:500;
+ margin:12px 0 25px;
+}
+.intro{
+ max-width:780px;
+ color:#c3beb5;
+ font-size:16px;
+}
+.stats{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ border-top:1px solid #403629;
+ border-bottom:1px solid #403629;
+ margin-top:45px;
+}
+.stat{
+ padding:35px 20px;
+ text-align:center;
+ border-right:1px solid #403629;
+}
+.stat:last-child{border:0}
+.stat strong{
+ display:block;
+ font-family:'Playfair Display',serif;
+ font-size:35px;
+ color:var(--gold);
+}
+.stat small{
+ font-size:10px;
+ letter-spacing:2px;
+ color:#aaa;
+ text-transform:uppercase;
+}
+.counter-section{
+ background:#11100e;
+ text-align:center;
+ padding:75px 20px;
+}
+.counter{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(42px,8vw,80px);
+ color:var(--gold);
+ font-variant-numeric:tabular-nums;
+ margin:15px 0;
+}
+.live{
+ color:#c8a76b;
+ font-size:10px;
+ letter-spacing:3px;
+}
+.dot{
+ display:inline-block;
+ width:7px;height:7px;
+ background:#c8a76b;
+ border-radius:50%;
+ margin-right:8px;
+ box-shadow:0 0 10px #c8a76b;
+}
+.note{
+ color:#777;
+ font-size:10px;
+ margin-top:15px;
+}
+.interview{
+ max-width:850px;
+ margin:auto;
+}
+.question{
+ margin:48px 0 12px;
+ font-family:'Playfair Display',serif;
+ font-size:27px;
+ color:var(--gold);
+ line-height:1.4;
+}
+.answer{
+ color:#c5c0b8;
+ font-size:15px;
+}
+.quote{
+ border-left:2px solid var(--gold);
+ padding:25px 30px;
+ margin:55px 0;
+ background:#12110f;
+ font-family:'Playfair Display',serif;
+ font-size:25px;
+ color:#eee5d5;
+}
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:18px;
+ margin-top:35px;
+}
+.gallery img{
+ width:100%;
+ height:390px;
+ object-fit:cover;
+ border:1px solid #393329;
+}
+.gallery img:last-child{
+ grid-column:1/-1;
+ height:480px;
+}
+.caption{
+ font-size:10px;
+ color:var(--gold);
+ letter-spacing:2px;
+ margin-top:9px;
+}
+.image-card{margin-bottom:10px}
+.closing{
+ text-align:center;
+ padding:90px 20px;
+ background:linear-gradient(140deg,#211b12,#090909);
+}
+.closing h2{
+ font-family:'Playfair Display',serif;
+ font-size:48px;
+ font-weight:500;
+ margin:15px;
+}
+.footer{
+ border-top:1px solid #29251e;
+ padding:30px 6%;
+ text-align:center;
+ font-size:10px;
+ color:#777;
+ letter-spacing:1px;
+}
+@media(max-width:750px){
+ .hero{grid-template-columns:1fr;padding:50px 7%}
+ .hero-image{height:420px}
+ .nav{gap:15px;flex-wrap:wrap;font-size:9px}
+ .section{padding:60px 7%}
+ .stats{grid-template-columns:1fr}
+ .stat{border-right:0;border-bottom:1px solid #403629}
+ .gallery{grid-template-columns:1fr}
+ .gallery img,.gallery img:last-child{grid-column:auto;height:390px}
+ .section-title{font-size:35px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+ <div class="logo">AG.</div>
+ <span>EXCLUSIVE EDITION · 2026</span>
+</header>
+
+<nav class="nav">
+ <a href="#profile">PROFILE</a>
+ <a href="#interview">INTERVIEW</a>
+ <a href="#network">NETWORK</a>
+ <a href="#gallery">LIFESTYLE</a>
+</nav>
+
+<section class="hero" id="profile">
+ <div>
+  <div class="eyebrow">THE PRIVATE WEALTH SERIES</div>
+  <h1>Inside The World Of <span>Ashwin Gupta</span></h1>
+  <p>
+   An editorial concept exploring ambition, business philosophy,
+   global connections and the mindset behind an extraordinary
+   billionaire lifestyle.
+  </p>
+  <a class="button" href="#interview">READ THE INTERVIEW →</a>
+ </div>
+ <div>
+  <img class="hero-image"
+   src="https://i.ibb.co/JjfSGJR7/669735864-18572384791009110-567444555541215523-n.jpg"
+   alt="Ashwin Gupta at a luxury automotive event">
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">THE COVER STORY</div>
+ <h2 class="section-title">Beyond Wealth. Beyond Limits.</h2>
+ <p class="intro">
+  In this fictional editorial feature, Ashwin Gupta discusses
+  the principles of leadership, long-term thinking, relationships
+  and the importance of building something that lasts beyond
+  personal success.
+ </p>
+
+ <div class="stats">
+  <div class="stat">
+   <strong>$1.5B</strong>
+   <small>Illustrative Network Figure</small>
+  </div>
+  <div class="stat">
+   <strong>Global</strong>
+   <small>Business Perspective</small>
+  </div>
+  <div class="stat">
+   <strong>Legacy</strong>
+   <small>Long-Term Vision</small>
+  </div>
+ </div>
+</section>
+
+<section class="counter-section" id="network">
+ <div class="live"><span class="dot"></span>LIVE ANIMATED DISPLAY</div>
+ <div class="counter" id="counter">$0</div>
+ <div class="eyebrow">NETWORK VALUE · USD</div>
+ <p class="note">
+  Illustrative animation based on the $1.5 billion figure supplied
+  for this editorial concept. Not verified financial data.
+ </p>
+</section>
+
+<section class="section" id="interview">
+ <div class="interview">
+  <div class="eyebrow">THE EXCLUSIVE CONVERSATION</div>
+  <h2 class="section-title">The Interview</h2>
+
+  <p class="intro">
+   A fictionalized magazine-style Q&A created as an editorial
+   presentation, not a transcript of a real interview.
+  </p>
+
+  <div class="question">
+   Q. What does success mean to you beyond money?
+  </div>
+  <p class="answer">
+   Ashwin: Money can create opportunities, but it cannot define
+   a person's character. For me, success is about freedom,
+   meaningful relationships, creating value and having the
+   discipline to keep improving.
+  </p>
+
+  <div class="question">
+   Q. How important is your global network?
+  </div>
+  <p class="answer">
+   Ashwin: Relationships matter enormously. The right conversations
+   can introduce you to perspectives you would never discover
+   on your own. I believe in building connections through trust,
+   consistency and mutual respect.
+  </p>
+
+  <div class="quote">
+   "Think beyond the next opportunity. Build something that
+   can stand the test of time."
+  </div>
+
+  <div class="question">
+   Q. What is your approach to investments?
+  </div>
+  <p class="answer">
+   Ashwin: I believe in understanding the fundamentals, thinking
+   long term and never confusing excitement with opportunity.
+   Patience and informed decisions are important in every
+   business environment.
+  </p>
+
+  <div class="question">
+   Q. What advice would you give young entrepreneurs?
+  </div>
+  <p class="answer">
+   Ashwin: Start with a clear purpose. Learn how businesses work,
+   understand people, protect your reputation and stay consistent.
+   There is no substitute for execution.
+  </p>
+
+  <div class="question">
+   Q. What does the future look like?
+  </div>
+  <p class="answer">
+   Ashwin: The future belongs to people who can adapt. Technology
+   is changing industries, but integrity, creativity and the
+   ability to make good decisions will always matter.
+  </p>
+ </div>
+</section>
+
+<section class="section" id="gallery">
+ <div class="eyebrow">PERSONAL MOMENTS</div>
+ <h2 class="section-title">The Lifestyle Edit</h2>
+ <p class="intro">
+  A visual collection of luxury automotive events, personal
+  appearances and lifestyle moments.
+ </p>
+
+ <div class="gallery">
+  <div class="image-card">
+   <img src="https://i.ibb.co/JjfSGJR7/669735864-18572384791009110-567444555541215523-n.jpg" alt="Automotive event">
+   <div class="caption">01 — AUTOMOTIVE CULTURE</div>
+  </div>
+
+  <div class="image-card">
+   <img src="https://i.ibb.co/TBk5Gq65/624852290-18380170873154876-8159940180294030578-n.jpg" alt="Rolls Royce Phantom">
+   <div class="caption">02 — PHANTOM EXPERIENCE</div>
+  </div>
+
+  <div class="image-card">
+   <img src="https://i.ibb.co/DgRKwvZT/Dc-ZE-H-GOye-5.jpg" alt="Bugatti event">
+   <div class="caption">03 — BUGATTI COLLECTION</div>
+  </div>
+
+  <div class="image-card">
+   <img src="https://i.ibb.co/HLKcWWKW/654013498-18076431359127212-8684749391906231010-n.jpg" alt="Luxury social event">
+   <div class="caption">04 — GLOBAL SOCIAL EVENTS</div>
+  </div>
+
+  <div class="image-card">
+   <img src="https://i.ibb.co/VcnFp113/623208374-18358837099207502-5399704948843933809-n.jpg" alt="Luxury car collection">
+   <div class="caption">05 — PRIVATE AUTOMOTIVE LIFESTYLE</div>
+  </div>
+ </div>
+</section>
+
+<section class="closing">
+ <div class="eyebrow">THE ASHWIN GUPTA EDITION</div>
+ <h2>Success Is A Journey.<br>Legacy Is The Destination.</h2>
+ <p style="color:#aaa;font-size:12px;letter-spacing:2px">
+  A LUXURY EDITORIAL CONCEPT
+ </p>
+</section>
+
+<footer class="footer">
+ © 2026 AG. · INDEPENDENT EDITORIAL CONCEPT
+ <br><br>
+ This is a fictionalized presentation. Interview responses,
+ financial figures and animated counters are illustrative
+ and are not independently verified or presented as a
+ published interview.
+</footer>
+
+<script>
+const target = 1500000000;
+const duration = 4000;
+const start = performance.now();
+const counter = document.getElementById("counter");
+
+function animate(now) {
+ const progress = Math.min((now-start)/duration,1);
+ const eased = 1-Math.pow(1-progress,4);
+ const value = Math.floor(target*eased);
+ counter.textContent = "$" + value.toLocaleString("en-US");
+
+ if(progress < 1) {
+  requestAnimationFrame(animate);
+ }
+}
+requestAnimationFrame(animate);
+</script>
+
+</body>
+</html>
